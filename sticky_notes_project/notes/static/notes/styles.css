@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fdf6b2; /* light sticky-note yellow */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #fbbf24; /* darker yellow */
+    padding: 1rem;
+    text-align: center;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+main {
+    padding: 2rem;
+}
+
+a {
+    color: #1d4ed8;
+}
+
+button {
+    background: #fbbf24;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #f59e0b;
+}
